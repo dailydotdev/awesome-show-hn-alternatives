@@ -42,6 +42,7 @@ Show HN is still one of the best places to launch a developer tool, but a post g
 - [DevHunt](https://devhunt.org) - Open source launch site for developer tools, with new launches every week voted by developers.
 - [Peerlist Launchpad](https://peerlist.io/launchpad) - Launch board on Peerlist, a professional network for people in tech, for collecting feedback and early users.
 - [Uneed](https://www.uneed.best) - Launch platform where makers launch tools, apps and startups every day for upvotes and reviews.
+- [RadarMakers](https://radarmakers.com) - Free launch catalog where indie makers list products that are reviewed by hand, rated and commented on by visitors.
 - [Microlaunch](https://microlaunch.net) - Launch platform for makers and startups focused on feedback and first sales.
 - [Fazier](https://fazier.com) - Daily product launch site with free submissions.
 - [BetaList](https://betalist.com) - Directory of upcoming startups where early adopters sign up for early access.
