@@ -56,6 +56,7 @@ Show HN is still one of the best places to launch a developer tool, but a post g
 - [SaaSHub](https://www.saashub.com) - Directory of software alternatives and new startups.
 - [OpenAlternative](https://openalternative.co) - Curated directory of open source alternatives to popular SaaS products.
 - [Futurepedia](https://www.futurepedia.io) - Directory of AI tools, updated daily.
+- [Tool Index](https://toolindex.net) - Directory of AI tools, SaaS and developer software, with free listings in exchange for a link back.
 
 ## Open source discovery
 
