@@ -43,6 +43,7 @@ Show HN is still one of the best places to launch a developer tool, but a post g
 - [Peerlist Launchpad](https://peerlist.io/launchpad) - Launch board on Peerlist, a professional network for people in tech, for collecting feedback and early users.
 - [Uneed](https://www.uneed.best) - Launch platform where makers launch tools, apps and startups every day for upvotes and reviews.
 - [Microlaunch](https://microlaunch.net) - Launch platform for makers and startups focused on feedback and first sales.
+- [RankInPublic](https://rankinpublic.xyz) - Launch leaderboard for SaaS, dev tools, and indie products (DR 55) with free instant listing, free dofollow backlinks, and a keyless Agent API (`POST /api/agent/submit`, `/llms.txt`).
 - [Fazier](https://fazier.com) - Daily product launch site with free submissions.
 - [BetaList](https://betalist.com) - Directory of upcoming startups where early adopters sign up for early access.
 - [Tiny Startups](https://www.tinystartups.com) - Pay-what-you-want launch platform and startup directory.
