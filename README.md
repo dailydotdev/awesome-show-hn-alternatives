@@ -54,6 +54,7 @@ Show HN is still one of the best places to launch a developer tool, but a post g
 
 - [AlternativeTo](https://alternativeto.net) - Crowdsourced software recommendations where a tool can be listed as an alternative to the products it replaces.
 - [SaaSHub](https://www.saashub.com) - Directory of software alternatives and new startups.
+- [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs.
 - [OpenAlternative](https://openalternative.co) - Curated directory of open source alternatives to popular SaaS products.
 - [Futurepedia](https://www.futurepedia.io) - Directory of AI tools, updated daily.
 
